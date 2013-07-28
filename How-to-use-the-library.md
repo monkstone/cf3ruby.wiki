@@ -63,6 +63,8 @@ def mouse_clicked
 end
 ```
 
-Since conteextfreeart version 3.0 the basic rule, is now called a shape. There may more than one of these shape rules included in the grammar (see :block above where there are three, each given a different weighting or probability no number given equates to a weighting factor of 1.0).
+Since contextfreeart version 3.0 the basic rule, is now called a shape. There may more than one of these shape rules included in the grammar:-
+
+See :block above where there are three, each given a different weighting or probability, no number given equates to a weighting factor of 1.0 (in this case we have weighting of 5.0, 1,0 and 0.1 = total 6.1). The actual probability of  the first :block rule being run is 5.0 / 6.1 and the others follow. So for example we look at the :neighbourhood shape rule we call :block 4 times, and the actual :block shape rules get run according to their probabilities. So what does rewind do, well with out rewind the shape would get drawn according the current position size etc rewind restores the position size etc to where it would have been if the immediately preceding shape rule had not been run.
 
 [contextfreeart.org]:http://www.contextfreeart.org/
