@@ -1,4 +1,4 @@
-The first thing do to is to run the included samples, it will give you an idea of what can be done. It might also be interesting to look at the huge range of examples at [contextfreeart.org][] for inspiration. However there are some limitations on what can be achieved, I have not yet implemented a depth sampling function so contextfreeart sketches that use the z parameter cannot be translated. But interestingly some sketches like my 'y' sketch are not possible using the c++ program, nor is a gui for adjusting the running sketch (control-panel ruby-processing).
+The first thing do to is to run the included samples, it will give you an idea of what can be done. It might also be interesting to look at the huge range of examples at [contextfreeart.org][] for inspiration. However there are some limitations on what can be achieved, I have not yet implemented a depth sampling function so contextfreeart sketches that use the z parameter cannot be translated. But interestingly some sketches like my 'y' sketch are not possible using the c++ program, nor is a gui for adjusting the running sketch (control-panel ruby-processing). The following example demonstrates the DSL features.
 
 ```ruby
 # city.rb after city.cfdg
@@ -62,5 +62,7 @@ def mouse_clicked
   draw_it
 end
 ```
+
+Since conteextfreeart version 3.0 the basic rule, is now called a shape. There may more than one of these shape rules included in the grammar (see :block above where there are three, each given a different weighting or probability).
 
 [contextfreeart.org]:http://www.contextfreeart.org/
