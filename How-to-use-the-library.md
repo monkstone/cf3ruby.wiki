@@ -63,6 +63,6 @@ def mouse_clicked
 end
 ```
 
-Since conteextfreeart version 3.0 the basic rule, is now called a shape. There may more than one of these shape rules included in the grammar (see :block above where there are three, each given a different weighting or probability).
+Since conteextfreeart version 3.0 the basic rule, is now called a shape. There may more than one of these shape rules included in the grammar (see :block above where there are three, each given a different weighting or probability no number given equates to a weighting factor of 1.0).
 
 [contextfreeart.org]:http://www.contextfreeart.org/
