@@ -10,7 +10,7 @@
 
 * [Clojure implementation][] by Mike Messinides
 [original]:http://www.contextfreeart.org/
-[Jashkenas]:https://github.com/jashkenas.com/context_free/
+[Jashkenas]:https://github.com/jashkenas/context_free/
 [Jeremy Ashkenas]:http://ashkenas.com/
 [Aza Raskin]:http://www.azarask.in/blog/
 [JavaScript]:http://code.google.com/p/contextfree/ 
