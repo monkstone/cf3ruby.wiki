@@ -1,11 +1,20 @@
-# ContextFreeArt - the implementations
+# ContextFreeArt - some other implementations
 
-* The [original][] c++ implementation [original]:http://www.contextfreeart.org
+* The [original][] by Chris Coyne, John Horigan and Mark Lentczner a C++ implementation 
 
-* [Jashkenas][] ruby implementation [Jashkenas](http://ashkenas.com/codework/context-free.html) by [Jeremy Ashkenas][] (http://ashkenas.com)
+* [Jashkenas][] ruby implementation  by [Jeremy Ashkenas][] (http://ashkenas.com)
 
-* [JavaScript implementation](http://code.google.com/p/contextfree) by [Aza Raskin](http://www.azarask.in/blog)
+* [Aza Raskin][] [JavaScript][] implementation 
 
-* [R6RS Scheme implementation](http://github.com/dharmatech/agave/blob/master/demos/cfdg.sls) by [dharmatech](http://github.com/dharmatech)
+* [R6RS Scheme implementation][] by [dharmatech][](http://github.com/dharmatech)
 
-* [Clojure implementation](http://groups.google.com/group/clojure/browse_frm/thread/ce795dd1fb646df1) by Mike Messinides
+* [Clojure implementation][]by Mike Messinides
+[original]:http://www.contextfreeart.org/
+[Jashkenas]:http://ashkenas.com/codework/context-free.html/
+[Jeremy Ashkenas]:http://ashkenas.com/
+[Aza Raskin]:http://www.azarask.in/blog/
+[JavaScript]:http://code.google.com/p/contextfree/ 
+[Clojure Implementation]:http://groups.google.com/group/clojure/browse_frm/thread/ce795dd1fb646df1/
+[R6RS Scheme implementation]:http://github.com/dharmatech/agave/blob/master/demos/cfdg.sls/
+[dharmatech][]:http://github.com/dharmatech/
+
