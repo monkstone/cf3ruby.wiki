@@ -10,11 +10,10 @@
 
 * [Clojure implementation][] by Mike Messinides
 [original]:http://www.contextfreeart.org/
-[Jashkenas]:http://ashkenas.com/codework/context-free.html/
+[Jashkenas]:http://github.com/jashkenas.com/context-free/
 [Jeremy Ashkenas]:http://ashkenas.com/
 [Aza Raskin]:http://www.azarask.in/blog/
 [JavaScript]:http://code.google.com/p/contextfree/ 
 [Clojure Implementation]:http://groups.google.com/group/clojure/browse_frm/thread/ce795dd1fb646df1/
 [R6RS Scheme implementation]:http://github.com/dharmatech/agave/blob/master/demos/cfdg.sls/
 [dharmatech]:http://github.com/dharmatech/
-
