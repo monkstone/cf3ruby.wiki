@@ -1,8 +1,8 @@
 # ContextFreeArt - the implementations
 
-* [The original](http://www.contextfreeart.org)
+* The [original][] c++ implementation [original]:http://www.contextfreeart.org
 
-* [Ruby implementation](http://ashkenas.com/codework/context-free.html) by [Jeremy Ashkenas](http://ashkenas.com)
+* [Jashkenas][] ruby implementation [Jashkenas](http://ashkenas.com/codework/context-free.html) by [Jeremy Ashkenas][] (http://ashkenas.com)
 
 * [JavaScript implementation](http://code.google.com/p/contextfree) by [Aza Raskin](http://www.azarask.in/blog)
 
