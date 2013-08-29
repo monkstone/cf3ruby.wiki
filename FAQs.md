@@ -4,7 +4,7 @@ We would like to support this, but there's a bug to fix, in the meantime to set 
 ```ruby
 setColorMode(HSB, 1.0)
 ```
-The in code you could set hue as follows:-
+The in shape rule you could set hue as follows:-
 ```
 hue: 60 / 360.0
 ```
