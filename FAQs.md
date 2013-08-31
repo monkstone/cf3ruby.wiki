@@ -1,10 +1,3 @@
-**Why can't I set hue in range 0..360, like regular cfdg program?**
+**Why is hue in range 0..360**
 
-We would like to support this, but there's a bug to fix, in the meantime to set hue in range 0..1.0, use:-
-```ruby
-colorMode(HSB, 1.0)
-```
-Then in shape rule you could set hue as follows:-
-```
-hue: 60 / 360.0
-```
+This is standard for cfdg (HSB 360, 1, 1, 1), so as DSL that is what is supported.
