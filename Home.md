@@ -1,5 +1,6 @@
 * [[About]]
 * [[Alternatives]]
+* [[The Basics (primitives and modifiers)]]
 * [[How to use the library]]
 * [[Reading Material]]
 * [[FAQs]]
