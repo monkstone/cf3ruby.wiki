@@ -39,4 +39,4 @@ Context is saved by using the **split** command (think of pushMatrix)
 
 Original context is restored using the **unwind** command (think of popMatrix)
 
-This behaviour mimics, but does not exactly replicate the way C++ cfdg splits operations (the "y" design sample is an example of this divergent behaviour where the split goes down on branch and then another in this implementation, whereas in the C++ the branches are followed simultaneously). Certain fractals such as the levy curve also demonstrate this behaviour, but are more subtly affected.
+This behaviour mimics, but does not exactly replicate the way C++ cfdg splits operations (the "y" design sample is an example of this divergent behaviour where the split goes down one branch and then another in this implementation, whereas in the C++ the branches are followed simultaneously). Certain fractals such as the levy curve also demonstrate this behaviour, but are more subtly affected.
