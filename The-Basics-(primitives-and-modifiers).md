@@ -23,7 +23,7 @@ ellipse _alias oval_ (supports rotation:, w: and h:)
 
 5. flip: invert
 
-## Color operations
+### Color operations
 
 Color is specified like C++ cfdg, HSB 360 1 1 1 _last being alpha/transparency_
 
@@ -33,7 +33,7 @@ Color is specified like C++ cfdg, HSB 360 1 1 1 _last being alpha/transparency_
 
 3. saturation:, brightness:, alpha: expects scalar in range 0 to 1.0 _alpha for transparency_
 
-## Context saving / restoring
+### Context saving / restoring
 
 Context is saved by using the **split** command (think of pushMatrix)
 
