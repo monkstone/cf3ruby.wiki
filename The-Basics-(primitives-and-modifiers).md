@@ -21,6 +21,8 @@ ellipse _alias oval_ (supports rotation:, w: and h:)
 
 4. rotation: for rotations since version 0.0.3 primitives as specified as above accept "degrees" for rotation, as well as the derived shapes
 
+5. flip: invert
+
 ## Color operations
 
 Color is specified like C++ cfdg, HSB 360 1 1 1 _last being alpha/transparency_
@@ -31,3 +33,10 @@ Color is specified like C++ cfdg, HSB 360 1 1 1 _last being alpha/transparency_
 
 3. saturation:, brightness:, alpha: expects scalar in range 0 to 1.0 _alpha for transparency_
 
+## Context saving / restoring
+
+Context is saved by using the **split** command (think of pushMatrix)
+
+Original context is restored using the **unwind** command (think of popMatrix)
+
+This behaviour mimics, but does not exactly replicate the way C++ cfdg splits operations (the "y" design sample is an example of this divergent behaviour where the split goes down on branch and then another in this implementation, whereas in the C++ the branches are followed simultaneously). Certain fractals such as the levy curve also demonstrate this behaviour, but are more subtly affected.
