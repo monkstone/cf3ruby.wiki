@@ -1,4 +1,4 @@
-## Primitives
+### Primitives
 In line with the C++ cfdg program, their are three basic primitive shapes (that get called as terminals)
 
 1.  circle (does not support rotation:, w: or h:) 
@@ -7,11 +7,11 @@ In line with the C++ cfdg program, their are three basic primitive shapes (that 
 
 3.  triangle (supports rotation:)
 
-## Extra primitive
+### Extra primitive
 
 ellipse _alias oval_ (supports rotation:, w: and h:)
 
-## Shape operations
+### Shape operations
 
 1. size: (__unless specified there is a default size, rendering is often terminated by reaching a size limit__)
 
