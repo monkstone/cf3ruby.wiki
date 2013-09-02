@@ -25,7 +25,7 @@ ellipse _alias oval_ (supports rotation:, w: and h:)
 
 ### Color operations
 
-Color is specified like C++ cfdg, HSB 360 1 1 1 _last being alpha/transparency_
+Color ( _since version 0.0.3_ ) is specified like C++ cfdg, HSB 360 1 1 1 _last being alpha/transparency_
 
 1. color: expects and an array as input eg [60, 1, 1, 1] is yellow
 
