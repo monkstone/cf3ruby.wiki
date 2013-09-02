@@ -13,19 +13,21 @@ ellipse _alias oval_ (supports rotation:, w: and h:)
 
 ### Shape operations
 
-1. size: (__unless specified there is a default size, rendering is often terminated by reaching a size limit__)
+1. size: __unless specified there is a default size, rendering is often terminated by reaching a size limit__
 
-2. w: and h: (_only available since version 0.0.4, used to create ellipse and rectangular shapes_)
+2. w: and h: _only available since version 0.0.4, used to create ellipse and rectangular shapes_
 
-3. x: and y: (_used for horizontal and vertical translation_)
+3. x: and y: _used for horizontal and vertical translation_
+
+4. rotation: for rotations since version 0.0.3 primitives as specified as above accept "degrees" for rotation, as well as the derived shapes
 
 ## Color operations
 
-Color is specified like C++ cfdg, HSB 360 1 1 1 (__last being alpha/transparency__)
+Color is specified like C++ cfdg, HSB 360 1 1 1 __last being alpha/transparency__
 
 1. color: expects and an array as input eg [60, 1, 1, 1] is yellow
 
 2. hue: expects scalar in range 0 to 360
 
-3. saturation:, brightness:, alpha: expects scalar in range 0 to 1.0 (_alpha for transparency_)
+3. saturation:, brightness:, alpha: expects scalar in range 0 to 1.0 _alpha for transparency_
 
