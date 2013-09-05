@@ -1,0 +1,1 @@
+This applies to most fractal sketches, you get the same result everytime you run the design. See levy, sierpinski, alhambra etc. (probability = 1).
