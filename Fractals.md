@@ -1,4 +1,4 @@
 ### Limitations of current DSL, and tricks you could should use
 A major limitation of the ruby-processing version is that it has a relatively limited stack ( _the C++ natively has a bigger stack, and this is increased by the dynamic offloading of the stack to temporary files, when required_ ).  Further in the absence of any sort of depth sorting (in the future we may introduce a z: parameter), you cannot readily influence the order in which shapes get rendered ( _cf vanilla cfdg_ ). However by setting a low alpha: value, that increases as the fractal develops you can get passable results, see sierpinski and levy examples.
 ### Benefits of ruby-processing DSL
-The main benefit of the ruby-processing over regular C++ cfdg, is that it is easy to add controls, that let you do live manipulation ( _see sierpinski example_ ) of the design variables.
+The main benefit of the ruby-processing over regular C++ cfdg, is that it is easy to add controls, that let you do live manipulation ( _see sierpinski example_ ) of the designs variables.
