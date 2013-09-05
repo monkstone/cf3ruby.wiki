@@ -3,4 +3,7 @@
 * [[The Basics (primitives and modifiers)]]
 * [[How to use the library]]
 * [[Reading Material]]
+* [[Fractals]]
+* [[Deterministic Designs]]
+* [[Non Deterministic Designs]]
 * [[FAQs]]
