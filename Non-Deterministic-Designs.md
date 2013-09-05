@@ -4,5 +4,5 @@ This happens because unless defined each rule is given a default weighting of 1 
 ```ruby
 shape :block, 0.1 do
 ```
- and we would have two different probabilitities **0.1 / 1.1** and **1 / 1.1**.  An alternative way of adding non-deterministice behaviour is to use of ruby rand (directly) to set a color or shape parameter.
+ and we would have two different probabilitities **0.1 / 1.1** and **1 / 1.1**.  An alternative way of adding non-deterministice behaviour is to use of ruby rand ( _directly_ ) to set a color or shape parameter.
 
