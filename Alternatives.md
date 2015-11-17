@@ -1,6 +1,6 @@
 ### ContextFreeArt - some other implementations
 
-* The [original][] by Chris Coyne, John Horigan and Mark Lentczner a C++ implementation now on [github][]
+* The [original][] by Chris Coyne, John Horigan and Mark Lentczner a C++ implementation wiki now on [github][]
 * A 3D version [Structure Synth][] by Syntopia, also C++ with opengl preview and output to sunflow / povray etc
 * [Jashkenas][] ruby implementation by [Jeremy Ashkenas][] 
 * [Aza Raskin][] [JavaScript][] implementation 
