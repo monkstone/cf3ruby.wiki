@@ -1,6 +1,6 @@
 ### ContextFreeArt - some other implementations
 
-* The [original][] by Chris Coyne, John Horigan and Mark Lentczner a C++ implementation
+* The [original][] by Chris Coyne, John Horigan and Mark Lentczner a C++ implementation now on [github][]
 * A 3D version [Structure Synth][] by Syntopia, also C++ with opengl preview and output to sunflow / povray etc
 * [Jashkenas][] ruby implementation by [Jeremy Ashkenas][] 
 * [Aza Raskin][] [JavaScript][] implementation 
@@ -15,3 +15,4 @@
 [R6RS Scheme implementation]:http://github.com/dharmatech/agave/blob/master/demos/cfdg.sls/
 [dharmatech]:https://github.com/dharmatech/
 [Structure Synth]:http://structuresynth.sourceforge.net/
+[github]:https://github.com/MtnViewJohn/context-free/wiki
